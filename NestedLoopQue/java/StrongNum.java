@@ -1,4 +1,4 @@
-package SwitchQue.java;
+package NestedLoopQue.java;
 import java.util.Scanner;
 public class StrongNum {
     public static void main(String[] args){

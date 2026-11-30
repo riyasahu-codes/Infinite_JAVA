@@ -1,3 +1,5 @@
+package Shery;
+
 public class Swap {
     public static void main(String[] args){
         float a = 5.0f;
