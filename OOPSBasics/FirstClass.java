@@ -22,11 +22,6 @@ public class FirstClass {
         s2.study();
         s1.printdetails();
         s2.printdetails();
-
-
-
-
-
     }
 }
 class Student{
