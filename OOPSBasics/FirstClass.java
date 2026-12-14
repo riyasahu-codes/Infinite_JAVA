@@ -33,7 +33,7 @@ class Student{
     String branch;
     //Behaviour
     void study(){
-        System.out.println("Student study.");
+        System.out.println("Student12 study.");
     }
     void attendClass(){
         System.out.println("STudent attend class.");
